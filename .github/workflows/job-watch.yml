@@ -1,4 +1,4 @@
-name: Job watch
+name: Job watch-2
 
 on:
   schedule:
