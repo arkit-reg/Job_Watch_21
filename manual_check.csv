@@ -56,6 +56,7 @@ Navinta,https://www.navinta.com/careers,couldn't find a job list on the page,202
 Nivagen Pharmaceuticals,https://nivagen.com/careers/,couldn't find a job list on the page,2026-11-10
 Novo Nordisk,https://www.novonordisk-us.com/,couldn't find a job list on the page,2026-11-23
 Nucleus RadioPharma,https://www.nucleusradiopharma.com/,couldn't find a job list on the page,2026-10-24
+Partner Therapeutics,https://www.partnertx.com,the site didn't respond in time,2026-12-06
 Pharbest Pharmaceuticals,https://www.pharbest.com/,couldn't connect to the site,2026-11-13
 Recipharm,https://www.recipharm.com/careers,couldn't find a job list on the page,2026-10-26
 Revolution Medicines,https://www.revmed.com/careers/,couldn't find a job list on the page,2026-10-24
@@ -75,7 +76,6 @@ Syneos Health,https://www.syneoshealth.com/,couldn't find a job list on the page
 Tergus Pharma,https://www.medpharm.com/about-us/careers/,couldn't find a job list on the page,2026-11-23
 Teva Pharmaceuticals,https://www.tevapharm.com/,couldn't find a job list on the page,2026-10-24
 Tris Pharma,https://www.trispharma.com/,couldn't find a job list on the page,2026-10-26
-TScan Therapeutics,https://www.tscan.com/careers/,couldn't find a job list on the page,2026-12-05
 Ultragenyx,https://www.ultragenyx.com/join-our-team/,couldn't find a job list on the page,2026-12-01
 Unicon Pharma,https://uniconpharma.com/,couldn't find a job list on the page,2026-11-13
 United Therapeutics,https://www.unither.com/index,couldn't find a job list on the page,2026-10-24
@@ -127,7 +127,7 @@ Agios Pharmaceuticals,https://phe.tbe.taleo.net/phe03/ats/careers/v2/jobSearch?a
 Alcanza Clinical Research,https://alcanzaclinical.pinpointhq.com/,couldn't find a job list on the page,2026-11-10
 Aldeyra Therapeutics,https://www.aldeyra.com/about/careers/,couldn't find a job list on the page,2026-11-10
 Almaject,https://www.almaject.com/,couldn't find a job list on the page,2026-11-24
-Alpha-9 Oncology,https://www.alpha9oncology.com/,couldn't connect to the site,2026-11-11
+Alpha-9 Oncology,https://www.alpha9oncology.com/,secure connection to the site failed,2026-11-11
 Altimmune,https://www.altimmune.com/,couldn't find a job list on the page,2026-11-10
 Amarin,https://www.amarincorp.com/,couldn't find a job list on the page,2026-11-10
 Analytical Lab Group,https://www.analyticallabgroup.com/,couldn't connect to the site,2026-11-11
@@ -224,14 +224,13 @@ Geron,https://www.geron.com/about-geron/careers-open-positions/,couldn't find a 
 GMP Pros,https://gmppros.com/about-us/,couldn't find a job list on the page,2026-11-24
 Greenleaf Health,https://www.greenleafhealth.com/,couldn't find a job list on the page,2026-11-10
 Harrow,https://www.harrow.com,the site didn't respond in time,2026-10-27
-Headlands Research,https://headlandsresearch.com/,couldn't find a job list on the page,2026-12-02
 Heron Therapeutics,https://www.herontx.com/careers/,couldn't find a job list on the page,2026-10-26
 Huvepharma,https://www.huvepharma.com/join-us/accountant/,couldn't find a job list on the page,2026-12-03
 Hyde Engineering + Consulting,https://hyde-ec.com/careers/,couldn't find a job list on the page,2026-11-24
 Immunocore,https://www.immunocore.com/careers,couldn't find a job list on the page,2026-11-24
 Immunome,https://www.immunome.com,couldn't connect to the site,2026-11-29
 ImprimisRx,https://www.imprimisrx.com/s/,couldn't find a job list on the page,2026-11-10
-Inhibrx,https://inhibrx.com/careers,couldn't find a job list on the page,2026-11-26
+Inhibrx,https://inhibrx.com/,couldn't find a job list on the page,2026-11-26
 INmune Bio,https://www.inmunebio.com/,couldn't find a job list on the page,2026-11-10
 Inovio Pharmaceuticals,https://inovio.com/careers/,couldn't find a job list on the page,2026-10-26
 insitro,https://www.insitro.com/join-us/,couldn't find a job list on the page,2026-11-10
@@ -273,7 +272,6 @@ NextCure,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment
 Nexus Pharmaceuticals,https://www.nexusphm.com/,couldn't find a job list on the page,2026-11-10
 Noramco,https://www.noramco.com/,couldn't find a job list on the page,2026-12-06
 Norbrook,https://www.norbrook.com/join-us/open-roles/,couldn't find a job list on the page,2026-11-10
-Nostrum Laboratories,https://www.nostrumlabs.com/career-opportunities.aspx,couldn't find a job list on the page,2026-11-10
 NOW Foods,https://www.nowfoods.com/,the site blocks automated visits (HTTP 403),2026-11-11
 Nutramax Laboratories,https://www.nutramaxlaboratories.com/,secure connection to the site failed,2026-11-11
 Nuvalent,https://nuvalent.com/careers,couldn't find a job list on the page,2026-11-18
@@ -294,7 +292,6 @@ PQE Group,https://www2.pqegroup.com/us/careers/,couldn't find a job list on the 
 Precision for Medicine,https://careers.precisiongroupcompanies.com/,couldn't find a job list on the page,2026-11-22
 Processa Pharmaceuticals,https://www.processapharmaceuticals.com/,couldn't find a job list on the page,2026-11-10
 ProKidney,https://www.prokidney.com,couldn't connect to the site,2026-11-29
-Protagonist Therapeutics,https://www.protagonist-inc.com/careers,couldn't find a job list on the page,2026-11-17
 Prothena,https://www.prothena.com/careers/,couldn't find a job list on the page,2026-11-10
 Provepharm,https://www.provepharm.com/global-fr_career_nous-rejoindre/,couldn't find a job list on the page,2026-11-25
 PSI CRO,https://www.psi-cro.com/,couldn't connect to the site,2026-11-29
