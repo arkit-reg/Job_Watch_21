@@ -18,7 +18,7 @@ Belcher Pharmaceuticals,https://www.belcherpharma.com/,couldn't find a job list 
 Bio-Techne,https://www.bio-techne.com,the site didn't respond in time,2026-10-26
 BioCentriq,https://www.biocentriq.com,secure connection to the site failed,2026-10-24
 BioMarin,https://www.biomarin.com/careers/jobs/,couldn't find a job list on the page,2026-12-03
-BioMedomics,https://www.biomedomics.com,couldn't connect to the site,2026-11-23
+BioMedomics,https://www.biomedomics.com/,couldn't find a job list on the page,2026-11-23
 Blueprint Medicines,https://www.blueprintmedicines.com/careers/,the site blocks automated visits (HTTP 403),2026-11-06
 Boehringer Ingelheim,https://www.boehringer-ingelheim.com/,couldn't find a job list on the page,2026-10-24
 Camber Pharmaceuticals,https://www.camberpharma.com/careers/,couldn't find a job list on the page,2026-10-26
@@ -43,16 +43,13 @@ Grifols,https://grifols.jobs/jobs/?q=quality,site couldn't be loaded,2026-11-06
 Guardian Drug Company,https://www.guardiandrug.com/careers/,couldn't find a job list on the page,2026-12-04
 Ingenus Pharmaceuticals,https://www.ingenus.com/careers,couldn't find a job list on the page,2026-10-26
 Intellectt,https://www.intellectt.com/,couldn't find a job list on the page,2026-11-13
-Katalyst HealthCares & Life Sciences,https://katalysthls.com/careers/,couldn't find a job list on the page,2026-11-23
 KVK-Tech,https://kvktech.com/careers/,couldn't find a job list on the page,2026-11-10
-Leading Pharma,https://www.leadingpharma.com/index.php/contacts/careers,couldn't find a job list on the page,2026-12-04
 Lonza,https://www.lonza.com,the site blocks automated visits (HTTP 403),2026-10-24
 Made Scientific,https://madescientific.com/,couldn't find a job list on the page,2026-11-23
 Merakris Therapeutics,https://merakris.com/,couldn't find a job list on the page,2026-10-24
 Mirum Pharmaceuticals,https://mirumpharma.com/careers/,couldn't find a job list on the page,2026-10-24
 Nature's Value,https://www.naturesvalue.com/career-opportunities-2/,the site blocks automated visits (HTTP 403),2026-11-26
 Navinta,https://www.navinta.com/careers,couldn't find a job list on the page,2026-11-13
-Nivagen Pharmaceuticals,https://nivagen.com/careers/,couldn't find a job list on the page,2026-11-10
 Novo Nordisk,https://www.novonordisk-us.com/,couldn't find a job list on the page,2026-11-23
 Nucleus RadioPharma,https://www.nucleusradiopharma.com/,couldn't find a job list on the page,2026-10-24
 Partner Therapeutics,https://careers.partnertx.com/careers/,couldn't find a job list on the page,2026-12-06
@@ -66,7 +63,6 @@ Sanaria,https://sanaria.com/about/careers/,couldn't find a job list on the page,
 Saptalis Pharmaceuticals,https://www.saptalis.com/,couldn't find a job list on the page,2026-11-13
 SGS,https://www.sgs.com/en/our-company/careers-at-sgs,couldn't find a job list on the page,2026-10-26
 SK pharmteco,https://www.skpharmteco.com,the site blocks automated visits (HTTP 403),2026-10-26
-Smith+Nephew,https://www.smith-nephew.com/en-us/,couldn't find a job list on the page,2026-11-13
 Spectrum Chemical,https://www.spectrumchemical.com,the site blocks automated visits (HTTP 403),2026-10-24
 STC Biologics,https://www.stcbiologics.com/,couldn't find a job list on the page,2026-11-29
 Supernus,https://www.supernus.com/careers-with-supernus,couldn't find a job list on the page,2026-10-26
@@ -74,14 +70,13 @@ Syneos Health,https://www.syneoshealth.com/,couldn't find a job list on the page
 Tergus Pharma,https://www.medpharm.com/about-us/careers/,couldn't find a job list on the page,2026-11-23
 Teva Pharmaceuticals,https://www.tevapharm.com/,couldn't find a job list on the page,2026-10-24
 Tris Pharma,https://www.trispharma.com/,couldn't find a job list on the page,2026-10-26
-TScan Therapeutics,https://www.tscan.com/careers/,couldn't connect to the site,2026-12-10
-Ultragenyx,https://www.ultragenyx.com/join-our-team/,couldn't find a job list on the page,2026-12-01
+TScan Therapeutics,https://www.tscan.com/careers/,couldn't find a job list on the page,2026-12-10
 Unicon Pharma,https://uniconpharma.com/,couldn't find a job list on the page,2026-11-13
 United Therapeutics,https://www.unither.com/index,couldn't find a job list on the page,2026-10-24
 UPM Pharmaceuticals,https://www.upm-inc.com/careers,couldn't find a job list on the page,2026-10-26
 WuXi Biologics,https://www.wuxibiologics.com/join-us/,couldn't find a job list on the page,2026-11-23
 Accord Healthcare,https://www.accordhealthcare.us/careers/,couldn't find a job list on the page,2026-11-24
-Ajanta Pharma USA,https://www.ajantapharmausa.com,the site returned an error (HTTP 520),2026-11-29
+Ajanta Pharma USA,https://www.ajantapharmausa.com/,couldn't find a job list on the page,2026-11-29
 Alembic Pharmaceuticals,https://www.alembicusa.com/,couldn't find a job list on the page,2026-10-26
 Amphastar Pharmaceuticals,https://www.amphastar.com/careers.html,couldn't find a job list on the page,2026-12-10
 Ascend Laboratories,https://ascendlaboratories.com/,couldn't find a job list on the page,2026-10-26
@@ -90,15 +85,15 @@ Biocon Biologics,https://www.bioconbiologics.com/working-with-us/,couldn't find 
 Bionpharma,https://bionpharma.com/,couldn't find a job list on the page,2026-10-30
 Breckenridge Pharmaceutical,https://www.bpirx.com,address not found (HTTP 404),2026-12-01
 CoreRx,https://bendbioscience.com/careers/,couldn't find a job list on the page,2026-10-26
-Cumberland Pharmaceuticals,https://www.cumberlandpharma.com,couldn't connect to the site,2026-11-29
+Cumberland Pharmaceuticals,https://www.cumberlandpharma.com/,couldn't find a job list on the page,2026-11-29
 Cytiva,https://www.cytivalifesciences.com/en/us/,couldn't find a job list on the page,2026-10-26
 Frontida BioPharm,https://www.frontidabiopharm.com,the site didn't respond in time,2026-10-26
 HUTCHMED,https://www.hutch-med.com/,couldn't find a job list on the page,2026-10-26
 Jubilant Cadista,https://www.jubilantcadista.com,couldn't connect to the site,2026-10-26
 Kowa Pharmaceuticals America,https://www.kowapharma.com/careers,couldn't find a job list on the page,2026-10-26
-Lundbeck,https://www.lundbeck.com,the site blocks automated visits (HTTP 403),2026-11-30
+Lundbeck,https://www.lundbeck.com/global/careers,couldn't find a job list on the page,2026-11-30
 Mallinckrodt,https://www.mallinckrodt.com/,couldn't find a job list on the page,2026-11-06
-Mayne Pharma,https://www.maynepharma.com,couldn't connect to the site,2026-11-29
+Mayne Pharma,https://www.maynepharma.com/,couldn't find a job list on the page,2026-11-29
 Meitheal Pharmaceuticals,https://www.meitheal.com,the site blocks automated visits (HTTP 403),2026-10-26
 Menarini Stemline,https://stemline.com/,couldn't find a job list on the page,2026-10-26
 Novadoz Pharmaceuticals,https://novadozpharma.com/current-openings/,couldn't find a job list on the page,2026-10-26
@@ -111,8 +106,6 @@ SOFIE,https://sofie.com/careers/,couldn't find a job list on the page,2026-10-26
 Solco Healthcare,https://www.solcohealthcare.com/careers/,couldn't find a job list on the page,2026-10-30
 Taiho Oncology,https://www.taihooncology.com/,couldn't find a job list on the page,2026-10-26
 Taro Pharmaceuticals,https://www.taro.com,the site blocks automated visits (HTTP 403),2026-10-26
-Telix Pharmaceuticals,https://telixpharma.com/careers/,couldn't find a job list on the page,2026-12-01
-Torrent Pharma,https://www.torrentpharma.com/careers/join-us/,couldn't find a job list on the page,2026-12-01
 Vetter Pharma,https://www.vetter-pharma.com/en/careers/,couldn't find a job list on the page,2026-11-24
 Xiromed,https://xiromed.com/usa/careers-2/,couldn't find a job list on the page,2026-11-24
 Abdera Therapeutics,https://www.abderatx.com/,address not found (HTTP 404),2026-11-11
@@ -134,7 +127,7 @@ Anresco Laboratories,https://anresco.com/careers/,couldn't find a job list on th
 Aphena Pharma Solutions,https://www.paycomonline.net/v4/ats/web.php/portal/9F7DCF1C9DF0F2B8ACE95BD7E3D851E3/career-page,couldn't find a job list on the page,2026-12-09
 Apogee Therapeutics,https://www.apogeetherapeutics.com,the site blocks automated visits (HTTP 403),2026-12-10
 Applied Therapeutics,https://www.appliedtherapeutics.com/,couldn't find a job list on the page,2026-12-01
-Arcturus Therapeutics,https://www.arcturusrx.com,the site returned an error (HTTP 520),2026-11-29
+Arcturus Therapeutics,https://www.arcturusrx.com/,couldn't find a job list on the page,2026-11-29
 Arizona Nutritional Sciences,https://secure10.entertimeonline.com/ta/6092232.careers?JobsSearch=1,couldn't find a job list on the page,2026-11-10
 ARL Bio Pharma,https://www.arlok.com/careers/,couldn't find a job list on the page,2026-11-22
 ArriVent BioPharma,https://arrivent.com/careers/,couldn't find a job list on the page,2026-11-10
@@ -209,7 +202,7 @@ Ergomed,https://www.ergomedplc.com/,the site returned an error (HTTP 503),2026-1
 Esperion,https://www.esperion.com,the site didn't respond in time,2026-10-27
 Eton Pharmaceuticals,https://etonpharma.com/careers,couldn't find a job list on the page,2026-10-26
 Everest Clinical Research,https://everestclinical.com/careers/,couldn't find a job list on the page,2026-11-24
-EyePoint Pharmaceuticals,https://www.eyepointpharma.com,couldn't connect to the site,2026-11-29
+EyePoint Pharmaceuticals,https://www.eyepointpharma.com/,couldn't find a job list on the page,2026-11-29
 Firma Clinical Research,https://www.firmaclinical.com/,address not found (HTTP 404),2026-11-25
 Foghorn Therapeutics,https://www.foghorntx.com,the site blocks automated visits (HTTP 403),2026-10-27
 Fulcrum Therapeutics,https://www.fulcrumtx.com/careers/,couldn't find a job list on the page,2026-11-11
@@ -277,7 +270,7 @@ Nutramax Laboratories,https://www.nutramaxlaboratories.com/,secure connection to
 Nuvalent,https://nuvalent.com/careers,couldn't find a job list on the page,2026-11-18
 Nuvation Bio,https://nuvationbio.com/positions/,couldn't find a job list on the page,2026-12-04
 Oakwood Labs,https://www.oakwoodlabs.com/,the site blocks automated visits (HTTP 403),2026-11-11
-Ocugen,https://www.ocugen.com,the site returned an error (HTTP 520),2026-11-29
+Ocugen,https://www.ocugen.com/,couldn't find a job list on the page,2026-11-29
 Olympia Pharmacy,https://www.olympiapharmacy.com/careers/,couldn't find a job list on the page,2026-11-10
 Opus Genetics,https://opusgtx.com/careers/,couldn't find a job list on the page,2026-11-10
 Palvella,https://www.palvellatx.com/careers,couldn't find a job list on the page,2026-11-10
@@ -328,7 +321,7 @@ Tedor Pharma,https://tedorpharma.com/about-us/careers/,couldn't find a job list 
 Tenaya Therapeutics,https://www.tenayatherapeutics.com/careers/,couldn't find a job list on the page,2026-11-10
 TG Therapeutics,https://www.tgtherapeutics.com/about-us/join-us/,couldn't find a job list on the page,2026-11-12
 Theratechnologies,https://theratech.com/careers/,couldn't find a job list on the page,2026-11-10
-Theravance Biopharma,https://www.zymeworks.com/,couldn't find a job list on the page,2026-10-26
+Theravance Biopharma,https://www.zymeworks.com,couldn't find a job list on the page,2026-10-26
 Time-Cap Labs,https://www.timecaplabs.com/,couldn't find a job list on the page,2026-11-10
 Tjoapack,https://www.tjoapack.com/careers,couldn't find a job list on the page,2026-11-10
 Trevena,https://www.trevena.com/careers,couldn't find a job list on the page,2026-11-10
