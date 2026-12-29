@@ -50,7 +50,7 @@ Lonza,https://www.lonza.com,the site blocks automated visits (HTTP 403),2026-10-
 Made Scientific,https://madescientific.com/,couldn't find a job list on the page,2026-11-23
 Merakris Therapeutics,https://merakris.com/,couldn't find a job list on the page,2026-10-24
 Mirum Pharmaceuticals,https://mirumpharma.com/careers/,couldn't find a job list on the page,2026-10-24
-Nature's Value,https://www.naturesvalue.com/career-opportunities-2/,couldn't connect to the site,2026-11-26
+Nature's Value,https://www.naturesvalue.com/career-opportunities-2/,the site blocks automated visits (HTTP 403),2026-11-26
 Navinta,https://www.navinta.com/careers,couldn't find a job list on the page,2026-11-13
 Novo Nordisk,https://www.novonordisk-us.com/,couldn't find a job list on the page,2026-11-23
 Nucleus RadioPharma,https://www.nucleusradiopharma.com/,couldn't find a job list on the page,2026-10-24
@@ -295,6 +295,7 @@ Lyra Therapeutics,https://lyratherapeutics.com/careers/culture/,couldn't find a 
 Matica Bio,https://www.maticabio.com/current-openings/,couldn't find a job list on the page,2026-11-10
 Medefil,https://www.medefilinc.com/careers/,couldn't find a job list on the page,2026-11-10
 MediciNova,https://medicinova.com/,couldn't find a job list on the page,2026-11-22
+Medix,https://www.medixteam.com,the site blocks automated visits (HTTP 403),2026-12-29
 Meridian Clinical Research,https://www.mcrmed.com/,address not found (HTTP 404),2026-11-11
 Mersana Therapeutics,https://www.dayonebio.com/careers/overview-careers/,couldn't find a job list on the page,2026-10-26
 Mesoblast,https://www.mesoblast.com/,the site blocks automated visits (HTTP 403),2026-11-11
@@ -374,6 +375,7 @@ Scynexis,https://www.scynexis.com/careers/,couldn't find a job list on the page,
 Seres Therapeutics,https://www.serestherapeutics.com/open-positions/,couldn't find a job list on the page,2026-11-10
 Shattuck Labs,https://www.shattucklabs.com/careers,couldn't find a job list on the page,2026-12-22
 Slayback Pharma,https://www.slaybackpharma.com/,couldn't connect to the site,2026-11-19
+Soleno Therapeutics,https://soleno.life/careers/,couldn't find a job list on the page,2026-12-29
 Solid Biosciences,https://www.solidbio.com/about/working-at-solid/open-positions/,couldn't find a job list on the page,2026-10-26
 Somerset Therapeutics,https://somersetpharma.com/current-positions/,couldn't find a job list on the page,2026-12-12
 Sovereign Pharmaceuticals,https://www.sovereignpharma.com/,couldn't find a job list on the page,2026-11-10
