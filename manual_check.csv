@@ -161,7 +161,6 @@ Avomeen,https://www.avomeen.com/,couldn't connect to the site,2026-11-11
 Aytu BioPharma,https://aytubio.com/careers/,couldn't find a job list on the page,2026-11-10
 Azzur Group,https://chrysalisgxp.com/about-us/careers/,couldn't find a job list on the page,2026-11-24
 Be Bio,https://be.bio/,couldn't connect to the site,2026-11-11
-Beacon Therapeutics,https://beacontx.isolvedhire.com/jobs/,couldn't find a job list on the page,2026-12-27
 Berkshire Sterile Manufacturing,https://www.berkshiresterilemanufacturing.com/,the site returned an error (HTTP 520),2026-11-29
 Best Formulations,https://sirioamericas.com/careers/,couldn't find a job list on the page,2026-11-22
 Bimeda,https://www.bimedacareers.com/,couldn't find a job list on the page,2026-11-10
@@ -254,7 +253,7 @@ GMP Pros,https://gmppros.com/about-us/,couldn't find a job list on the page,2026
 Greenleaf Health,https://www.greenleafhealth.com/,couldn't find a job list on the page,2026-11-10
 GreenLight Biosciences,https://www.greenlightbio.com/,the site blocks automated visits (HTTP 403),2026-12-27
 Harrow,https://www.harrow.com,the site didn't respond in time,2026-10-27
-Headlands Research,https://www.headlandsresearch.com/,the site said too many requests (HTTP 429),2026-12-25
+Headlands Research,https://headlandsresearch.com/,couldn't find a job list on the page,2026-12-25
 Heron Therapeutics,https://www.herontx.com/careers/,couldn't find a job list on the page,2026-10-26
 HilleVax,https://www.hillevax.com/,address not found (HTTP 404),2026-12-27
 Huvepharma,https://www.huvepharma.com/join-us/accountant/,couldn't find a job list on the page,2026-12-03
@@ -294,7 +293,7 @@ Lyndra Therapeutics,https://www.lyndra.com,couldn't connect to the site,2026-10-
 Lyophilization Technology,https://www.lyotechnology.com/,the site blocks automated visits (HTTP 403),2026-11-11
 Lyra Therapeutics,https://lyratherapeutics.com/careers/culture/,couldn't find a job list on the page,2026-12-27
 Matica Bio,https://www.maticabio.com/current-openings/,couldn't find a job list on the page,2026-11-10
-Medefil,https://www.medefilinc.com/careers/,couldn't find a job list on the page,2026-11-10
+Medefil,https://medefilpharma.com/careers/,couldn't find a job list on the page,2026-11-10
 MediciNova,https://medicinova.com/,couldn't find a job list on the page,2026-11-22
 Medix,https://www.medixteam.com/clients-reveal-how-medix-helped-them-solve-hiring-challenges/,couldn't find a job list on the page,2026-12-29
 Meridian Clinical Research,https://www.mcrmed.com/,address not found (HTTP 404),2026-11-11
@@ -376,6 +375,7 @@ Scynexis,https://www.scynexis.com/careers/,couldn't find a job list on the page,
 Seres Therapeutics,https://www.serestherapeutics.com/open-positions/,couldn't find a job list on the page,2026-11-10
 Shattuck Labs,https://www.shattucklabs.com/careers,couldn't find a job list on the page,2026-12-22
 Slayback Pharma,https://www.slaybackpharma.com/,couldn't connect to the site,2026-11-19
+Soleno Therapeutics,https://soleno.life/careers/,couldn't find a job list on the page,2026-12-30
 Solid Biosciences,https://www.solidbio.com/about/working-at-solid/open-positions/,couldn't find a job list on the page,2026-10-26
 Somerset Therapeutics,https://somersetpharma.com/current-positions/,couldn't find a job list on the page,2026-12-12
 Sovereign Pharmaceuticals,https://www.sovereignpharma.com/,couldn't find a job list on the page,2026-11-10
@@ -390,7 +390,7 @@ Tedor Pharma,https://tedorpharma.com/about-us/careers/,couldn't find a job list 
 Tenaya Therapeutics,https://www.tenayatherapeutics.com/careers/,couldn't find a job list on the page,2026-11-10
 TG Therapeutics,https://www.tgtherapeutics.com/about-us/join-us/,couldn't find a job list on the page,2026-11-12
 Theratechnologies,https://www.theratech.com/,address not found (HTTP 404),2026-12-24
-Theravance Biopharma,https://www.zymeworks.com,couldn't find a job list on the page,2026-10-26
+Theravance Biopharma,https://www.zymeworks.com/,couldn't find a job list on the page,2026-10-26
 Third Harmonic Bio,https://www.thirdharmonicbio.com/,address not found (HTTP 404),2026-12-27
 Time-Cap Labs,https://www.timecaplabs.com/,couldn't find a job list on the page,2026-11-10
 Tjoapack,https://www.tjoapack.com/careers,couldn't find a job list on the page,2026-11-10
@@ -420,3 +420,4 @@ Xenetic Biosciences,https://www.xeneticbio.com/about/careers,couldn't find a job
 XOMA Royalty,https://xoma.com/,couldn't find a job list on the page,2026-11-10
 Yourway,https://www.yourway.com/careers,couldn't find a job list on the page,2026-11-10
 Zealand Pharma,https://www.zealandpharma.com/,the site blocks automated visits (HTTP 403),2026-11-11
+Zevra Therapeutics,https://zevra.com/careers/,couldn't find a job list on the page,2026-12-30
